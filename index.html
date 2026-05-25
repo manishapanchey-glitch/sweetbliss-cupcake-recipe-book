@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sweet Bliss Cupcakes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 class="main-heading">Sweet Bliss Cupcakes</h1>
+
+<marquee>Freshly Baked Cupcakes Made With Love ❤</marquee>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="cart.html">Cart</a>
+    <a href="contact.html">Contact</a>
+	<a href="https://www.allrecipes.com/search?q=cupcake" target="_blank">More Recipes</a>
+</nav>
+
+<div class="image-section">
+    <img src="https://static.vecteezy.com/system/resources/thumbnails/041/933/431/small/ai-generated-chocolate-cupcake-with-chocolate-frosting-on-transparent-background-free-png.png" onclick="goToRecipe('chocolate')">
+    <img src="https://static.vecteezy.com/system/resources/previews/055/240/033/non_2x/delicious-strawberry-cupcake-on-transparent-background-png.png" onclick="goToRecipe('strawberry')">
+    <img src="https://static.vecteezy.com/system/resources/previews/049/413/464/non_2x/vanilla-cupcake-with-white-frosting-transparent-png.png" onclick="goToRecipe('vanilla')">
+    <img src="https://static.vecteezy.com/system/resources/previews/052/558/022/non_2x/red-velvet-cupcake-isolated-on-transparent-background-png.png" onclick="goToRecipe('redvelvet')">
+	 
+</div>
+
+<!-- RECIPE CARDS -->
+<div class="recipe-wrapper">
+
+    <div class="recipe-card" id="chocolate">
+        <h2>Chocolate Cupcake</h2>
+        <<h3>Ingredients:</h3>
+        <ul>
+            <li>1 cup flour</li>
+            <li>1/2 cup cocoa powder</li>
+            <li>1 cup sugar</li>
+            <li>2 eggs</li>
+            <li>1/2 cup butter</li>
+        </ul>
+        <h3>Instructions:</h3>
+        <ol>
+            <li>Preheat oven to 180°C.</li>
+            <li>Mix dry ingredients.</li>
+            <li>Add eggs and butter.</li>
+            <li>Bake for 20 minutes.</li>
+        </ol>
+    </div>
+
+    <div class="recipe-wrapper">
+
+    <div class="recipe-card" id="strawberry">
+        <h2>Strawberry Cupcake</h2>
+        <h3>Ingredients:</h3>
+        <ul>
+            <li>1 cup flour</li>
+            <li>1 cup sugar</li>
+            <li>Strawberry essence</li>
+            <li>Pink food color</li>
+        </ul>
+        <h3>Instructions:</h3>
+        <ol>
+            <li>Mix all ingredients.</li>
+            <li>Add strawberry flavor.</li>
+            <li>Bake for 20 minutes.</li>
+        </ol>
+    </div>
+
+    <div class="recipe-wrapper">
+
+    <div class="recipe-card" id="vanilla">
+        <h2>Vanilla Cupcake</h2>
+        <h3>Ingredients:</h3>
+        <ul>
+            <li>1 cup flour</li>
+            <li>1 cup sugar</li>
+            <li>2 eggs</li>
+            <li>1 tsp vanilla essence</li>
+        </ul>
+        <h3>Instructions:</h3>
+        <ol>
+            <li>Mix ingredients well.</li>
+            <li>Pour into molds.</li>
+            <li>Bake for 20 minutes.</li>
+        </ol>
+    </div>
+
+    <div class="recipe-wrapper">
+
+    <div class="recipe-card" id="redvelvet">
+        <h2>Red Velvet Cupcake</h2>
+        <h3>Ingredients:</h3>
+        <ul>
+            <li>1 cup flour</li>
+            <li>1 tbsp cocoa</li>
+            <li>1 cup sugar</li>
+            <li>Red food color</li>
+        </ul>
+        <h3>Instructions:</h3>
+        <ol>
+            <li>Mix ingredients.</li>
+            <li>Add red color.</li>
+            <li>Bake 20 minutes.</li>
+        </ol>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
